@@ -1,0 +1,6 @@
+/artifacts/
+# Local Blender masters, source models, textures, previews and generated index
+/assets/bases/
+/local.json
+__pycache__/
+*.py[cod]
