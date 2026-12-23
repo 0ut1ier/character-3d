@@ -47,6 +47,9 @@
 
 The original illustration is on the left. The front, side and back renders on the right come from the same Blender model.
 
+[Download the Nyxie AI Modeling Guide](https://github.com/CheshireMew/character-3d/raw/refs/heads/main/examples/nyxie/nyxie-ai-modeling-guide.pdf) (PDF in Chinese, 79 pages, 23 MB)<br>
+Repository path [`examples/nyxie/nyxie-ai-modeling-guide.pdf`](./examples/nyxie/nyxie-ai-modeling-guide.pdf)
+
 ## Getting started
 
 Your AI assistant needs to support Agent Skills, read images, work with local files and run commands. Install Python 3 and Blender for modeling. For a guide alone, you can skip Blender and install the [PDF dependencies](references/tools.md).
@@ -91,4 +94,4 @@ Share the path to your `.blend` file and specify what to change and what to keep
 
 ## License and assets
 
-The skill, scripts and documentation are licensed under [MPL-2.0](LICENSE). Nyxie’s design, artwork and renders are shown for demonstration and are excluded from that license. The repository does not include the character project, source meshes or textures. The [base mesh manifest](references/bases.json) lists sources and import settings. Check the terms for each third-party asset before use.
+The skill, scripts and documentation are licensed under [MPL-2.0](LICENSE). Nyxie’s design, artwork, renders and sample guide are provided for demonstration and are excluded from that license. The repository does not include the character project, source meshes or textures. The [base mesh manifest](references/bases.json) lists sources and import settings. Check the terms for each third-party asset before use.

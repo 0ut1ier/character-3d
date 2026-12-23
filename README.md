@@ -47,6 +47,9 @@
 
 左一是原画，右边是同一个 Blender 模型的正面、侧面和背面渲染图。
 
+[下载《夜希 Nyxie AI 建模指导手册》](https://github.com/CheshireMew/character-3d/raw/refs/heads/main/examples/nyxie/nyxie-ai-modeling-guide.pdf)（中文 PDF，79 页，约 23 MB）<br>
+仓库路径 [`examples/nyxie/nyxie-ai-modeling-guide.pdf`](./examples/nyxie/nyxie-ai-modeling-guide.pdf)
+
 ## 怎么用？
 
 选一个支持 Agent Skills、能看图、读写本地文件和运行命令的 AI 助手。建模需要安装 Python 3 和 Blender。如果只做指导手册，可以跳过 Blender，按[工具说明](references/tools.md)安装 PDF 相关依赖。
@@ -91,4 +94,4 @@ npx skills add CheshireMew/character-3d
 
 ## 许可与素材
 
-本仓库的 Skill、脚本和配套文档采用 [MPL-2.0](LICENSE)。夜希的角色设计、原画和渲染图仅用于项目展示，不在该许可范围内。仓库不含角色工程、源模型或贴图。第三方素材的来源见[底模清单](references/bases.json)，使用前请核对各自的授权。
+本仓库的 Skill、脚本和配套文档采用 [MPL-2.0](LICENSE)。夜希的角色设计、原画、渲染图和示例手册仅用于项目展示，不在该许可范围内。仓库不含角色工程、源模型或贴图。第三方素材的来源见[底模清单](references/bases.json)，使用前请核对各自的授权。

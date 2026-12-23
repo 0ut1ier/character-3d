@@ -47,6 +47,9 @@
 
 左端が原画です。右の3枚は同じ Blender モデルを正面、側面、背面からレンダリングしたものです。
 
+[『夜希 Nyxie AI モデリングガイド』をダウンロード](https://github.com/CheshireMew/character-3d/raw/refs/heads/main/examples/nyxie/nyxie-ai-modeling-guide.pdf)（中国語版 PDF、全79ページ、約23 MB）<br>
+リポジトリ内のパス [`examples/nyxie/nyxie-ai-modeling-guide.pdf`](./examples/nyxie/nyxie-ai-modeling-guide.pdf)
+
 ## 使い方
 
 Agent Skills に対応し、画像の読み取り、ローカルファイルの操作、コマンド実行ができる AI アシスタントを使います。モデリングには Python 3 と Blender が必要です。資料の作成だけなら Blender は不要です。[設定手順](references/tools.md)に沿って PDF 用のライブラリをインストールしてください。
@@ -91,4 +94,4 @@ npx skills add CheshireMew/character-3d
 
 ## ライセンスと素材
 
-スキル、スクリプト、付属文書には [MPL-2.0](LICENSE) を適用します。夜希のキャラクターデザイン、原画、レンダリング画像は作例として掲載しており、このライセンスの対象外です。キャラクターのプロジェクト、元のモデル、テクスチャは同梱していません。[素体の一覧](references/bases.json)には入手先と読み込み設定を記載しています。第三者の素材を使う際は、それぞれの利用条件を確認してください。
+スキル、スクリプト、付属文書には [MPL-2.0](LICENSE) を適用します。夜希のキャラクターデザイン、原画、レンダリング画像、サンプルのガイドは作例として掲載しており、このライセンスの対象外です。キャラクターのプロジェクト、元のモデル、テクスチャは同梱していません。[素体の一覧](references/bases.json)には入手先と読み込み設定を記載しています。第三者の素材を使う際は、それぞれの利用条件を確認してください。
