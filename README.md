@@ -81,6 +81,14 @@ npx skills add CheshireMew/character-3d
 
 [工具安装与配置](references/tools.md) · [底模下载与适配](references/bases.md) · [原画与模型对比](references/alignment.md) · [制作建模指导手册](references/model-guide.md) · [表情与动作](references/motion.md) · [公开建模教程](references/tutorials.md)
 
+## Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CheshireMew/character-3d/star-history/star-history-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CheshireMew/character-3d/star-history/star-history.svg">
+  <img alt="character-3d 的 GitHub 星标增长趋势" src="https://raw.githubusercontent.com/CheshireMew/character-3d/star-history/star-history.svg">
+</picture>
+
 ## 许可与素材
 
 本仓库的 Skill、脚本和配套文档采用 [MPL-2.0](LICENSE)。夜希的角色设计、原画和渲染图仅用于项目展示，不在该许可范围内。仓库不含角色工程、源模型或贴图。第三方素材的来源见[底模清单](references/bases.json)，使用前请核对各自的授权。

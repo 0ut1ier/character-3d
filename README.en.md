@@ -81,6 +81,14 @@ Share the path to your `.blend` file and specify what to change and what to keep
 
 [Tool setup](references/tools.md) · [Base meshes and fitting](references/bases.md) · [Compare the model with the artwork](references/alignment.md) · [Modeling guides](references/model-guide.md) · [Expressions and animation](references/motion.md) · [Public tutorials](references/tutorials.md) (in Chinese)
 
+## Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CheshireMew/character-3d/star-history/star-history-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CheshireMew/character-3d/star-history/star-history.svg">
+  <img alt="GitHub Star History for character-3d" src="https://raw.githubusercontent.com/CheshireMew/character-3d/star-history/star-history.svg">
+</picture>
+
 ## License and assets
 
 The skill, scripts and documentation are licensed under [MPL-2.0](LICENSE). Nyxie’s design, artwork and renders are shown for demonstration and are excluded from that license. The repository does not include the character project, source meshes or textures. The [base mesh manifest](references/bases.json) lists sources and import settings. Check the terms for each third-party asset before use.
