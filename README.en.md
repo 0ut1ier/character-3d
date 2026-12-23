@@ -29,13 +29,13 @@
 
 <!-- readme-header:end -->
 
-## Start with a character drawing
+## Nyxie · From character art to a Blender model
 
-`character-3d` is an Agent Skill. Give a compatible AI agent your artwork to prepare a modeling guide or start a Blender character. If you already have a `.blend` file, tell the agent what looks off and what to preserve.
+<p align="center"><img src="./assets/readme/nyxie-art.png" width="30%" alt="Nyxie character artwork"><img src="./assets/readme/nyxie-front.png" width="23%" alt="Nyxie in Blender, front view"><img src="./assets/readme/nyxie-side.png" width="23%" alt="Side view"><img src="./assets/readme/nyxie-back.png" width="23%" alt="Back view"></p>
 
-For instance, a bob can look heavy because the locks are too wide from the front or too thick in profile. This diagram shows how a guide curve sets the flow of one lock and how progressively smaller cross sections give it a lighter tip.
+From left to right, the **original illustration** and **front, side and back renders of the same Blender model**. Compare Nyxie’s expression and proportions in the front view, then follow the short skirt, train and bow around the waist in the other two views.
 
-![A guide curve, tapered cross sections and the resulting split hair tip](assets/readme/hero.svg)
+`character-3d` is an Agent Skill. Give a compatible AI agent your artwork to prepare a modeling guide, build an editable Blender character or refine an existing `.blend` project.
 
 ## Install and try it
 
@@ -45,23 +45,23 @@ Run this command with Node.js installed, then select your agent.
 npx skills add CheshireMew/character-3d
 ```
 
-Attach a drawing and try a focused request.
+Attach your artwork and try this request.
 
-> Use $character-3d to prepare head references from this artwork. Show the front, profile and main hair groups. Mark any inferred contours hidden by hair. Let me review the views before editing the model.
+> Use $character-3d to turn this illustration into an editable Blender character. Preserve the expression, body proportions and outfit colors. Show me the turnaround first and flag any inferred details. Once I approve it, build the model and render it from the front, side and back.
 
-Check which drawing the agent used for the front view. Compare the eye line, chin and hair roots across views. Inferred shapes should be identified. Creating new illustrations requires an agent with image generation tools.
+If you have a turnaround, attach it too. Drawing any missing views requires an agent with image generation tools.
 
 ## Choose a task
 
 | What you have | What to ask for | What to review |
 | --- | --- | --- |
 | Artwork, turnarounds or a turntable video | Prepare an AI modeling guide | A PDF, an index searchable by part, figure or page, and editable layout files |
-| Artwork and an optional base mesh | Build the character in Blender | An editable project, modeling scripts, clay renders and fully shaded previews from matching cameras |
+| Artwork and an optional base mesh | Build the character in Blender | An editable project, modeling scripts, and full-color renders from three views |
 | An existing project and a specific issue | Revise one part while preserving the baseline | A separate candidate file, a reference overlay and new renders of the affected views |
 
 **Example revision**
 
-> Use $character-3d to check the cheek width. Hide the side locks and ears, then measure from cheek to cheek at the same height. Keep the chin and expression. Show the revised clay head and the complete hairstyle from the same camera.
+> Use $character-3d to refine the train in this project. Keep the front hem length and the bow at the back of the waist. Smooth the line from the waist to the train in profile, save a new version and show full-color side and rear three-quarter renders.
 
 When a construction problem comes up, the agent looks for public tutorials, explains the relevant principle and tests it on one part. The final guide uses selected artwork and verified views of the current model. Pitfalls are described in text.
 
@@ -83,4 +83,4 @@ The detailed guides are in Chinese.
 
 ## License and assets
 
-The skill, scripts and documentation are licensed under [MPL-2.0](LICENSE). Artwork, meshes, textures and generated projects stay local. The [base mesh manifest](references/bases.json) lists sources and import settings. Check the terms for each third-party asset before use.
+The skill, scripts and documentation are licensed under [MPL-2.0](LICENSE). Nyxie’s design, artwork and renders are shown for demonstration and are excluded from that license. The repository does not include the character project, source meshes or textures. The [base mesh manifest](references/bases.json) lists sources and import settings. Check the terms for each third-party asset before use.
