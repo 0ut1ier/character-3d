@@ -1,7 +1,7 @@
 <!-- readme-header:start -->
 
 <p align="center">
-  <img src="./assets/readme/logo.svg" width="100" alt="character-3d">
+  <img src="./assets/readme/nyxie-logo.png" width="100" height="100" alt="character-3d">
 </p>
 
 <h1 align="center">character-3d</h1>
