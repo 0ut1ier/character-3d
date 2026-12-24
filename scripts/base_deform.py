@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Evaluate short pose probes against actual evaluated geometry. No saved keyframes."""
 
 import math

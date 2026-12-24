@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Blender-side entry point for run.py."""
 from fnmatch import fnmatchcase
 import json

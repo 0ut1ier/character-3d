@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Argument and file contracts for the reusable asset tools (system Python)."""
 
 import json

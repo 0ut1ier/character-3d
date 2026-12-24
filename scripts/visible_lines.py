@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Visible geometry lines for a static Blender camera. No material or wireframe pass."""
 import bpy
 from mathutils import Vector

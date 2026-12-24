@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """CLI discovery is built from the argparse definitions, without opening Blender."""
 import json
 import sys

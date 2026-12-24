@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Blender-side model intake, VRM 0 naming and reproducible geometry inventory."""
 
 from fnmatch import fnmatchcase

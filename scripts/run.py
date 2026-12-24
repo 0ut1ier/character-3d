@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Run with system Python. Blender tasks are executed by the embedded interpreter."""
 import argparse
 import hashlib

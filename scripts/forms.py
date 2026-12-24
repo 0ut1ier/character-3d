@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Blender geometry helpers. +Z up, -Y toward the front camera."""
 from math import atan2, cos, sin, tau, radians, degrees, isfinite
 import bpy

@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Project an author's reference curves onto a saved render. Coordinates are pixels."""
 from bisect import bisect_right
 import json

@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Index a guide from its layout or a legacy PDF. Lookup only needs the stdlib."""
 from hashlib import sha256
 from pathlib import Path

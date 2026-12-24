@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Trace wired image inputs and create throwaway render-only material diagnostics."""
 import colorsys
 import math

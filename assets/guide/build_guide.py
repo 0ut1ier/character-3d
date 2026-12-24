@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Copy with guide_index.py into the project alongside book.json and assets/."""
 from collections import OrderedDict
 from functools import lru_cache

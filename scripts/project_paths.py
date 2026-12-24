@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Resolve project names identically in the launcher and Blender."""
 from pathlib import Path
 import re

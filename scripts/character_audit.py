@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Read the evaluated scene at a single frame. UV stretch uses the surface metric."""
 from contextlib import contextmanager
 from fnmatch import fnmatchcase

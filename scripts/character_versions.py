@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Revisions of a saved Blender project. No live UI or implicit overwrites."""
 from fnmatch import fnmatchcase
 from hashlib import sha256

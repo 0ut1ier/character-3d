@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Intersect the pixel centre with all evaluated triangles, including back surfaces."""
 from mathutils import Vector
 import numpy as np

@@ -1,3 +1,4 @@
+raise SystemExit("Disabled in offline head profile. See SECURITY.md")
 """Non-destructive Blender fitting operations run inside character_versions.revision."""
 
 import bpy

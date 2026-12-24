@@ -1,3 +1,5 @@
+> **Offline head profile** — Only [SKILL.md](SKILL.md) and [SECURITY.md](SECURITY.md) apply here. The following upstream instructions are archival. Do not run them.
+
 <!-- readme-header:start -->
 
 <p align="center">
